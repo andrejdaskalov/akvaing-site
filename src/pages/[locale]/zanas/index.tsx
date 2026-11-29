@@ -1,10 +1,10 @@
-import Repository from '@/repository/strapi_repo'
+import { LOCALES } from '@/i18n/locales'
 import Intl from '../../../i18n/intl'
 import { useEffect, useState } from 'react'
 import Head from 'next/head'
 
 export async function getStaticPaths() {
-    const locales = ['mk', 'en']
+    const locales = [...LOCALES]
     const paths = locales.map((locale) => ({ params: { locale: locale } }))
     return { paths, fallback: false }
 }

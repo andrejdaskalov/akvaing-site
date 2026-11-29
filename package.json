@@ -3,17 +3,19 @@
   "version": "0.1.0",
   "private": true,
   "scripts": {
-    "dev": "next dev",
-    "build": "next build",
+    "dev": "tinacms dev -c \"next dev\"",
+    "dev:site": "next dev",
+    "thumbs": "node scripts/make-thumbs.mjs",
+    "build": "node scripts/make-thumbs.mjs && tinacms build && next build",
+    "build:local": "node scripts/make-thumbs.mjs && tinacms build --local --skip-cloud-checks && next build",
     "start": "next start",
     "lint": "next lint",
-    "export": "next export"
+    "export:strapi": "node scripts/export-strapi.mjs"
   },
   "dependencies": {
     "@types/node": "20.4.2",
     "@types/react": "18.2.14",
     "@types/react-dom": "18.2.7",
-    "axios": "^1.6.7",
     "bootstrap": "^5.3.2",
     "bootstrap-icons": "^1.11.3",
     "eslint": "8.44.0",
@@ -22,13 +24,17 @@
     "next": "13.4.9",
     "next-export-i18n": "^2.3.5",
     "next-intl": "^3.4.1",
-    "react": "18.2.0",
+    "react": "18.3.1",
     "react-bootstrap": "^2.9.1",
-    "react-dom": "18.2.0",
+    "react-dom": "18.3.1",
     "ts-node": "^10.9.2",
     "typescript": "^5.4.5"
   },
   "devDependencies": {
-    "@types/bootstrap": "^5.2.6"
+    "@tinacms/cli": "^4.0.5",
+    "@types/bootstrap": "^5.2.6",
+    "mysql2": "^3.24.6",
+    "sharp": "^0.35.6",
+    "tinacms": "^3.15.2"
   }
 }

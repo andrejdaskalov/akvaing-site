@@ -1,0 +1,21 @@
+{
+  "name": "Урбанистички проект за куќа",
+  "type": "urban",
+  "priority": 1,
+  "date": "2023-05-03",
+  "images": [
+    "/images/rizov_a393199c21.jpg"
+  ],
+  "mk": {
+    "title": "Урбанистички проект за куќа",
+    "location": "Сопиште",
+    "purpose": "Домување",
+    "concept": "Урбанистички проект за разработување на урбанистички план за село."
+  },
+  "en": {
+    "title": "Housing Urban planning ",
+    "location": "Sopishte",
+    "purpose": "Housing",
+    "concept": "Urban project for the development of an urban plan for a village."
+  }
+}

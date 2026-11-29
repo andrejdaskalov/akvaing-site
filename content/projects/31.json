@@ -1,0 +1,29 @@
+{
+  "name": "Хотел ресторан",
+  "type": "architecture",
+  "priority": 1,
+  "date": "2023-05-09",
+  "images": [
+    "/images/mantovo_se_Page_1_707d4d9c81.png",
+    "/images/mantovo_se_Page_2_9cb316dfd5.png",
+    "/images/mantovo_se_Page_3_845db2ae8c.png",
+    "/images/mantovo_se_Page_4_0cc62ae317.png",
+    "/images/mantovo_se_Page_5_f7a443d3c0.png",
+    "/images/mantovo_se_Page_6_d8a317f356.png",
+    "/images/mantovo_se_Page_7_9b1f15441f.png",
+    "/images/mantovo_se_Page_8_2b7fb71060.png",
+    "/images/mantovo_se_Page_9_ee1a294471.png"
+  ],
+  "mk": {
+    "title": "Хотел ресторан",
+    "location": "Езеро Мантово",
+    "purpose": "Сместувачки капацитети",
+    "concept": "Хотел со ресторан на брег на езеро Мантово."
+  },
+  "en": {
+    "title": "Hotel restaurant",
+    "location": "Mantovo Lake",
+    "purpose": "Hotels",
+    "concept": "Hotel restaurant on the shore of lake Mantovo."
+  }
+}

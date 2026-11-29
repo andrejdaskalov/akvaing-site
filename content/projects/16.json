@@ -1,0 +1,30 @@
+{
+  "name": "Семејна куќа ЕА",
+  "type": "architecture",
+  "priority": 1,
+  "date": "2021-06-01",
+  "images": [
+    "/images/situacija_d94c6a4881.jpg",
+    "/images/02_d3d99fbe5b.jpg",
+    "/images/03_fdf7f43b9c.jpg",
+    "/images/04_1ef414d615.jpg",
+    "/images/05_3bfdf323a8.jpg",
+    "/images/06_5efbefb01f.jpg",
+    "/images/vlezna_aaaddcb2f7.jpg",
+    "/images/predna_fasada_d0a78873ad.jpg",
+    "/images/bocna_atrium_e5ee05947c.jpg",
+    "/images/zadna_fasada_701dfecb1c.jpg"
+  ],
+  "mk": {
+    "title": "Семејна куќа ЕА",
+    "location": "Кучково, Скопје",
+    "purpose": "Домување",
+    "concept": "Објект со едноставна и чиста форма, лоциран во природно опкружување.\nПреку големи отвори овозможено е поврзување на објектот со надворешноста."
+  },
+  "en": {
+    "title": "Family house EA",
+    "location": "Kuchkovo, Skopje",
+    "purpose": "Housing",
+    "concept": "A simple shape structure, located in a surrounding full of nature. \nThe large scale openings contributes to the link between the house and the outdoors.\n"
+  }
+}

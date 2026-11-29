@@ -1,0 +1,29 @@
+{
+  "name": "Семејна куќа ФК",
+  "type": "architecture",
+  "priority": 1,
+  "date": "2024-05-14",
+  "images": [
+    "/images/spoeni_kera_Page_9_a271cef51f.png",
+    "/images/spoeni_kera_Page_7_b00b7f9af9.png",
+    "/images/spoeni_kera_Page_8_ca19637b09.png",
+    "/images/spoeni_kera_Page_1_d359f43b06.png",
+    "/images/spoeni_kera_Page_2_0b1aa3cf05.png",
+    "/images/spoeni_kera_Page_3_39b3c8dce3.png",
+    "/images/spoeni_kera_Page_4_13561e8e92.png",
+    "/images/spoeni_kera_Page_5_0337b4aa40.png",
+    "/images/spoeni_kera_Page_6_fef220452a.png"
+  ],
+  "mk": {
+    "title": "Семејна куќа ФК",
+    "location": "Скопје",
+    "purpose": "Домување",
+    "concept": "Семејна куќа во урбаното градско подрачје на Скопје."
+  },
+  "en": {
+    "title": "Family House FK",
+    "location": "Skopje",
+    "purpose": "Housing",
+    "concept": "Family house in the urban area of Skopje city."
+  }
+}

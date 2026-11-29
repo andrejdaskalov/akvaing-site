@@ -1,3 +1,4 @@
+import { LOCALES } from "@/i18n/locales";
 import { Router, useRouter } from "next/router";
 import { useState, useEffect } from "react";
 import 'bootstrap/dist/css/bootstrap.min.css'
@@ -97,7 +98,7 @@ export default function AkvaingNavbar() {
                                 </div>
 
                             <ButtonGroup>
-                                {["mk", "en"].map((loc) => (
+                                {LOCALES.map((loc) => (
                                     <ToggleButton
                                         key={loc}
                                         id={`radio-${loc}`}

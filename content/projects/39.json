@@ -1,0 +1,25 @@
+{
+  "name": "Станбен простор БД",
+  "type": "interior",
+  "priority": 1,
+  "date": "2021-05-06",
+  "images": [
+    "/images/render_1_304221d638.png",
+    "/images/pogled_vrata_823c52aa7f.png",
+    "/images/pogled_tv_94818075ae.png",
+    "/images/render_trpezarija_8e0e5a1ed4.png",
+    "/images/trpezarija_2_dc55be3d39.png"
+  ],
+  "mk": {
+    "title": "Станбен простор БД",
+    "location": "Штип",
+    "purpose": "Ентериерно уредување",
+    "concept": "Ентериерно уредување на дел од станбена куќа во Штип."
+  },
+  "en": {
+    "title": "Housing unit BD",
+    "location": "Shtip",
+    "purpose": "Interior Design",
+    "concept": "Interior design of part of family house in Shtip."
+  }
+}

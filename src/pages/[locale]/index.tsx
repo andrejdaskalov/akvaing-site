@@ -1,5 +1,6 @@
+import { LOCALES } from '@/i18n/locales'
 import Head from 'next/head'
-import Repository from '../../repository/strapi_repo'
+import Repository from '../../repository/content_repo'
 import { useRouter } from 'next/router'
 import Post from '../../model/Post'
 import Intl from '@/i18n/intl'
@@ -8,7 +9,7 @@ import ProjectScroll from '@/component/project_scroll'
 
 
 export async function getStaticPaths() {
-    const locales = ['mk', 'en']
+    const locales = [...LOCALES]
     const paths = locales.map((locale) => ({ params: { locale: locale } }))
     return { paths, fallback: false }
 }
@@ -61,7 +62,7 @@ export default function Home(props: { locale: string, architecturePosts: Post[],
 
 
 
-    const navigateToProject = (id: number) => {
+    const navigateToProject = (id: string) => {
         router.push(props.locale + '/project/' + id)
     }
 

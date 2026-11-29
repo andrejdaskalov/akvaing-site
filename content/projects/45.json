@@ -1,0 +1,24 @@
+{
+  "name": "Продажен киоск",
+  "type": "architecture",
+  "priority": 1,
+  "date": "2022-05-04",
+  "images": [
+    "/images/01a_634769349d.png",
+    "/images/02a_59abb01640.png",
+    "/images/03a_6619ffd496.png",
+    "/images/04a_a4f4968bea.png"
+  ],
+  "mk": {
+    "title": "Продажен киоск",
+    "location": "Ист Гејт Мол, Скопје",
+    "purpose": "Трговски единици",
+    "concept": "Дизајн на продажен киоск."
+  },
+  "en": {
+    "title": "Retail design",
+    "location": "East Gate Mall, Skopje",
+    "purpose": "Commercial centre",
+    "concept": "Design of retail unit."
+  }
+}

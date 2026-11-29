@@ -4,7 +4,7 @@ import Card from './card';
 
 const ProjectScroll = (props: {
     projects: Post[],
-    navigateToProject: (id: number) => void,
+    navigateToProject: (id: string) => void,
     title: string
 }) => {
     const scrollRef = useRef<HTMLDivElement>(null);

@@ -1,0 +1,22 @@
+{
+  "name": "Етно парк",
+  "type": "hydro",
+  "priority": 1,
+  "date": "2018-04-26",
+  "images": [
+    "/images/66366319_483654592404215_4448451852152864768_o_1024x681_913ea97fad.jpg",
+    "/images/20180426_100112_9e7b87ab96.jpg"
+  ],
+  "mk": {
+    "title": "Етно парк",
+    "location": "Општина Чешиново-Облешево",
+    "purpose": "Партерно уредување",
+    "concept": "Еко етно парк, с.Соколарци, посветен на локални јата штркови."
+  },
+  "en": {
+    "title": "Eco park",
+    "location": "Municipality of Cheshinovo-Obleshevo",
+    "purpose": "Landscaping",
+    "concept": "Eco park in Sokolarci village, dedicated to local storks."
+  }
+}

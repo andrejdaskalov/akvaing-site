@@ -1,0 +1,71 @@
+name: Build and deploy
+
+# Runs on every push to master (including the commits TinaCMS makes when an editor clicks Save).
+on:
+  push:
+    branches: [master]
+  workflow_dispatch:
+
+# One deploy at a time; a newer save waits for the running one instead of racing it.
+concurrency:
+  group: deploy
+  cancel-in-progress: false
+
+permissions:
+  contents: read
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: npm
+
+      - run: npm ci
+
+      # With Tina Cloud credentials: full build (indexes content, builds a working /admin).
+      # Without them (e.g. before Tina Cloud is set up): local build, /admin will not log in.
+      - name: Build
+        env:
+          NEXT_PUBLIC_TINA_CLIENT_ID: ${{ secrets.TINA_PUBLIC_CLIENT_ID }}
+          TINA_TOKEN: ${{ secrets.TINA_TOKEN }}
+        run: |
+          if [ -n "$TINA_TOKEN" ] && [ -n "$NEXT_PUBLIC_TINA_CLIENT_ID" ]; then
+            npm run build
+          else
+            echo "::warning::TINA_TOKEN / TINA_PUBLIC_CLIENT_ID not set, building without Tina Cloud"
+            npm run build:local
+          fi
+
+      - name: Generate sitemap.txt
+        working-directory: out
+        run: |
+          find . -path ./_next -prune -o -path ./admin -prune -o ! -name "*.html" -print \
+            | sed 's|^\./|https://akvaing.mk/|' | tail -n +2 > sitemap.txt
+          wc -l sitemap.txt
+
+      # Explicit FTPS with strict certificate checking. FTP_SERVER must be the hosting server's real
+      # hostname (the certificate does not cover ftp.akvaing.mk).
+      # Only uploads changed files and only removes files this action uploaded earlier, so unrelated
+      # files on the host (e.g. .well-known for SSL renewal) are never touched.
+      # FTP_DIR (repository *variable*) is the target folder; it defaults to the safe "test/" folder.
+      - name: Upload to hosting
+        uses: SamKirkland/FTP-Deploy-Action@v4.3.5
+        with:
+          server: ${{ secrets.FTP_SERVER }}
+          username: ${{ secrets.FTP_USERNAME }}
+          password: ${{ secrets.FTP_PASSWORD }}
+          protocol: ftps
+          port: 21
+          security: strict
+          local-dir: ./out/
+          server-dir: ${{ vars.FTP_DIR || 'test/' }}
+          exclude: |
+            **/.git*
+            **/.git*/**
+            **/.well-known/**

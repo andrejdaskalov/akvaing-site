@@ -1,0 +1,24 @@
+{
+  "name": "Ски центар Пониква",
+  "type": "hydro",
+  "priority": 1,
+  "date": "2013-04-01",
+  "images": [
+    "/images/IMG_0982_0d4caa534c.JPG",
+    "/images/IMG_1069_f5e4ee2e83.JPG",
+    "/images/DSCN_3008_6c6b636252.JPG",
+    "/images/IMG_1222_3a2176db4f.JPG"
+  ],
+  "mk": {
+    "title": "Ски центар Пониква",
+    "location": " Пониква",
+    "purpose": "Хидротехника",
+    "concept": "Проект за систем за вештачки снег Ски центар Пониква."
+  },
+  "en": {
+    "title": "Snowmaking system Ponikva",
+    "location": "Ponikva",
+    "purpose": "Hydrotechnics",
+    "concept": "Main design project for snowmaking system in Ponikva."
+  }
+}

@@ -6,7 +6,7 @@ enum PostType {
 }
 
 class Post {
-    public id: number
+    public id: string
     public title: string
     public imageUrls: string[]
     public thumbnailUrls: string[]
@@ -22,8 +22,8 @@ class Post {
 
 
 
-    constructor(id: number, title: string, imageUrls: string[], thumbnailUrls: string[], location?: string, purpose?: string, date?: string, concept?: string, createdAt?: string, updatedAt?: string, publishedAt?: string, locale?: string, type?: string) {
-        this.id = id;
+    constructor(id: number | string, title: string, imageUrls: string[], thumbnailUrls: string[], location?: string, purpose?: string, date?: string, concept?: string, createdAt?: string, updatedAt?: string, publishedAt?: string, locale?: string, type?: string) {
+        this.id = String(id);
         this.title = title;
         this.imageUrls = imageUrls ? imageUrls : [];
         this.thumbnailUrls = thumbnailUrls ? thumbnailUrls : [];
@@ -48,19 +48,19 @@ class Post {
             title: this.title,
             imageUrls: this.imageUrls,
             thumbnailUrls: this.thumbnailUrls,
-            location: this.location,
-            purpose: this.purpose,
-            date: this.date,
-            concept: this.concept,
-            createdAt: this.createdAt,
-            updatedAt: this.updatedAt,
-            publishedAt: this.publishedAt,
-            locale: this.locale,
-            type: this.type
+            location: this.location ?? null,
+            purpose: this.purpose ?? null,
+            date: this.date ?? null,
+            concept: this.concept ?? null,
+            createdAt: this.createdAt ?? null,
+            updatedAt: this.updatedAt ?? null,
+            publishedAt: this.publishedAt ?? null,
+            locale: this.locale ?? null,
+            type: this.type ?? null
         }
     }
 
-    public copyWith({ id, title, imageUrls, thumbnailUrls, location, purpose, date, concept, createdAt, updatedAt, publishedAt, locale, type }: { id?: number, title?: string, imageUrls?: string[], thumbnailUrls?: string[], location?: string, purpose?: string, date?: string, concept?: string, createdAt?: string, updatedAt?: string, publishedAt?: string, locale?: string, type?: string }): Post {
+    public copyWith({ id, title, imageUrls, thumbnailUrls, location, purpose, date, concept, createdAt, updatedAt, publishedAt, locale, type }: { id?: number | string, title?: string, imageUrls?: string[], thumbnailUrls?: string[], location?: string, purpose?: string, date?: string, concept?: string, createdAt?: string, updatedAt?: string, publishedAt?: string, locale?: string, type?: string }): Post {
         return new Post(id ? id : this.id, title ? title : this.title, imageUrls ? imageUrls : this.imageUrls, thumbnailUrls ? thumbnailUrls : this.thumbnailUrls, location ? location : this.location, purpose ? purpose : this.purpose, date ? date : this.date, concept ? concept : this.concept, createdAt ? createdAt : this.createdAt, updatedAt ? updatedAt : this.updatedAt, publishedAt ? publishedAt : this.publishedAt, locale ? locale : this.locale, type ? type : this.type);
     }
 

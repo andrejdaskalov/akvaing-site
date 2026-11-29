@@ -1,0 +1,25 @@
+{
+  "name": "Семејна куќа ЏД",
+  "type": "architecture",
+  "priority": 1,
+  "date": "2021-05-06",
+  "images": [
+    "/images/situacija_K_459cb29997.jpg",
+    "/images/spoeni_demir_Page_1_25c7b546eb.png",
+    "/images/spoeni_demir_Page_2_03c6d056dc.png",
+    "/images/spoeni_demir_Page_3_7f19381b28.png",
+    "/images/fasada_d6f034d076.jpg"
+  ],
+  "mk": {
+    "title": "Семејна куќа ЏД",
+    "location": "општина Конче",
+    "purpose": "Домување",
+    "concept": "Едноставна семејна викенд куќа."
+  },
+  "en": {
+    "title": "Family House XD",
+    "location": "Konche",
+    "purpose": "Housing",
+    "concept": "A simple family weekend retreat."
+  }
+}

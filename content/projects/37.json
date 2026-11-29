@@ -1,0 +1,23 @@
+{
+  "name": "Станбен простор ДК",
+  "type": "interior",
+  "priority": 1,
+  "date": "2020-05-06",
+  "images": [
+    "/images/03_d6f0475bbc.JPG",
+    "/images/01_54be12154b.jpg",
+    "/images/04_028038ce5e.JPG"
+  ],
+  "mk": {
+    "title": "Станбен простор ДК",
+    "location": "Капиштец, Скопје",
+    "purpose": "Ентериерно уредување",
+    "concept": "Дизајн на дел од станбена единица во Kапиштец, Скопје."
+  },
+  "en": {
+    "title": "Housing unit DK",
+    "location": "Капиштец, Скопје",
+    "purpose": "Interior Design",
+    "concept": "Interior design for part of housing unit in Kapishtec, Skopje."
+  }
+}

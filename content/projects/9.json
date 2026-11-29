@@ -1,0 +1,23 @@
+{
+  "name": "Регулација на река",
+  "type": "hydro",
+  "priority": 1,
+  "date": "2017-05-10",
+  "images": [
+    "/images/IMG_2416_92d182ab91.JPG",
+    "/images/IMG_2402_bbb07f3278.JPG",
+    "/images/IMG_2230_445f66132a.JPG"
+  ],
+  "mk": {
+    "title": "Регулација на река",
+    "location": "Општина Зрновци",
+    "purpose": "Хидротехника",
+    "concept": "Регулација на Морошка река с.Мородвис."
+  },
+  "en": {
+    "title": "River Regulation",
+    "location": "Municipality of Zrnovci",
+    "purpose": "Хидротехника",
+    "concept": "Regulation of Moroshka River in Morodvis village."
+  }
+}

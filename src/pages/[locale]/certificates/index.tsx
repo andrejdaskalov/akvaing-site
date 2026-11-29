@@ -1,3 +1,4 @@
+import { LOCALES } from '@/i18n/locales'
 import LightGallery from 'lightgallery/react';
 
 // import styles
@@ -8,31 +9,25 @@ import 'lightgallery/css/lg-thumbnail.css';
 import lgThumbnail from 'lightgallery/plugins/thumbnail';
 import lgZoom from 'lightgallery/plugins/zoom';
 import Intl from '../../../i18n/intl'
-import Repository from '@/repository/strapi_repo'
-import { useEffect, useState } from 'react'
+import Repository from '@/repository/content_repo'
 import Head from 'next/head';
 
 export async function getStaticPaths() {
-    const locales = ['mk', 'en']
+    const locales = [...LOCALES]
     const paths = locales.map((locale) => ({ params: { locale: locale } }))
     return { paths, fallback: false }
 }
 
 export async function getStaticProps({ params }: { params: { locale: string } }) {
     const locale = params.locale
-    return { props: { locale: locale } }
+    const certificates = await new Repository().getCertificates()
+    return { props: { locale: locale, certificates: certificates } }
 }
 
-export default function Certificates(props: { locale: string }) {
+export default function Certificates(props: { locale: string, certificates: string[] }) {
     const translation = new Intl();
     const t = (key: string) => translation.getTranslation(props.locale ? props.locale : 'mk', key);
-    const repository = new Repository();
-    const [certificates, setCertificates] = useState<string[]>([]);
-    useEffect(() => {
-        repository.getCertificates().then(certificates => {
-            setCertificates(certificates)
-        })
-    }, [])
+    const certificates = props.certificates;
     return (
         <>
             <Head>

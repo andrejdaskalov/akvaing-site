@@ -1,0 +1,22 @@
+{
+  "name": "Реконструкција на мост",
+  "type": "hydro",
+  "priority": 1,
+  "date": "2019-07-22",
+  "images": [
+    "/images/IMG_2159_0b56680e44.JPG",
+    "/images/IMG_2160_7e349ee2f4.JPG"
+  ],
+  "mk": {
+    "title": "Реконструкција на мост",
+    "location": "Општина Карбинци",
+    "purpose": "Градежништво",
+    "concept": "Реконструкција на мост врска с.Долни Балван - Таринци"
+  },
+  "en": {
+    "title": "Bridge reconstruction",
+    "location": "Municipality of Karbinci",
+    "purpose": "Construction",
+    "concept": "Reconstruction of bridge between Dolni Balvan and Tarinci villages."
+  }
+}

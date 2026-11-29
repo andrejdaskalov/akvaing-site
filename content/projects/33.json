@@ -1,0 +1,26 @@
+{
+  "name": "Семејна куќа АХ",
+  "type": "architecture",
+  "priority": 1,
+  "date": "2023-05-09",
+  "images": [
+    "/images/ljubanci_1_Page_1_4b415e97e1.png",
+    "/images/ljubanci_1_Page_2_fba17195f4.png",
+    "/images/ljubanci_1_Page_3_7e243eb66e.png",
+    "/images/ljubanci_1_Page_4_b69b1459bb.png",
+    "/images/ljubanci_1_Page_5_a71a60b9f4.png",
+    "/images/ljubanci_1_Page_6_ac4c703068.png"
+  ],
+  "mk": {
+    "title": "Семејна куќа АХ",
+    "location": "с.Љубанци, Скопје",
+    "purpose": "Домување",
+    "concept": "Семејна куќа во рурална околина, со прекрасен поглед кон град Скопје."
+  },
+  "en": {
+    "title": "Family house AH",
+    "location": "Ljubanci, Skopje",
+    "purpose": "Housing",
+    "concept": "Family house in the rural area, with a wonderfull view of city of Skopje."
+  }
+}

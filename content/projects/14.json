@@ -1,0 +1,21 @@
+{
+  "name": "Фотоволтаични електрани",
+  "type": "hydro",
+  "priority": 1,
+  "date": "2023-10-15",
+  "images": [
+    "/images/20230307_160201_bc9691899e.jpg"
+  ],
+  "mk": {
+    "title": "Фотоволтаични електрани",
+    "location": "Пробиштип",
+    "purpose": "Градежништво",
+    "concept": "Основен проект за фотоволтаична централа за фабрика ТАБ МАК Пробиштип"
+  },
+  "en": {
+    "title": "Photovoltaic power station",
+    "location": "Probishtip",
+    "purpose": "Construction",
+    "concept": "Main design project for Photovoltaic power station for TAB MAK factory in Probishtip."
+  }
+}

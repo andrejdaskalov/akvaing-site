@@ -1,0 +1,27 @@
+{
+  "name": "Семејна куќа ЛТ",
+  "type": "architecture",
+  "priority": 1,
+  "date": "2024-05-07",
+  "images": [
+    "/images/SPOENI_Page_1_a34be25d43.jpg",
+    "/images/SPOENI_Page_2_1d6c9cf077.jpg",
+    "/images/SPOENI_Page_3_4bd76ed874.jpg",
+    "/images/SPOENI_Page_7_ad7b4d168d.jpg",
+    "/images/SPOENI_Page_4_21d770bc80.jpg",
+    "/images/SPOENI_Page_6_7245f47042.jpg",
+    "/images/SPOENI_Page_5_d2d2293245.jpg"
+  ],
+  "mk": {
+    "title": "Семејна куќа ЛТ",
+    "location": "Чучер Сандево",
+    "purpose": "Домување",
+    "concept": "Семејна куќа во општина Чучер Сандево."
+  },
+  "en": {
+    "title": "Family House LT",
+    "location": "Chucher Sandevo",
+    "purpose": "Housing",
+    "concept": "Family house in Chucher Sandevo."
+  }
+}
