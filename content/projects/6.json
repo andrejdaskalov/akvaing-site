@@ -1,0 +1,22 @@
+{
+  "name": "Основен проект за регулација",
+  "type": "hydro",
+  "priority": 1,
+  "date": "2018-06-14",
+  "images": [
+    "/images/DSC_0524_b2ab8fbcf0.JPG",
+    "/images/20180614_195256_5f78659d30.jpg"
+  ],
+  "mk": {
+    "title": "Основен проект за регулација",
+    "location": "с.Карбинци, Општина Карбинци",
+    "purpose": "Хидротехника",
+    "concept": "Регулација на река Козјачка во с.Карбинци"
+  },
+  "en": {
+    "title": "Main design project for river regulation",
+    "location": "Karbinci village",
+    "purpose": "Hydrotechnics",
+    "concept": "Regulation of Kozjachka River in Karbinci village."
+  }
+}

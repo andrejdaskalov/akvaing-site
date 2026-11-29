@@ -1,0 +1,25 @@
+{
+  "name": "Систем за вештачки снег",
+  "type": "hydro",
+  "priority": 1,
+  "date": "2013-04-01",
+  "images": [
+    "/images/DSCN_2555_937b58cb97.jpg",
+    "/images/DSCN_2550_60825003be.jpg",
+    "/images/DSCN_2576_e95953a74a.jpg",
+    "/images/IMG_1280_af2f3e462b.JPG",
+    "/images/DSCN_2999_a18fa0a285.JPG"
+  ],
+  "mk": {
+    "title": "Систем за вештачки снег",
+    "location": "Крушево",
+    "purpose": "Хидротехника",
+    "concept": "Проект Систем за вештачки снег Ски центар Крушево"
+  },
+  "en": {
+    "title": "Snowmaking system",
+    "location": "Krushevo",
+    "purpose": "Hydrotecnics",
+    "concept": "Main design project for snowmaking system in Krushevo."
+  }
+}

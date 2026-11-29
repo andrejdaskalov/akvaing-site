@@ -1,0 +1,27 @@
+{
+  "name": "Семејна куќа КС",
+  "type": "architecture",
+  "priority": 1,
+  "date": "2021-05-06",
+  "images": [
+    "/images/pogled_napredn_18a9d5c76a.jpg",
+    "/images/01_985c3e529e.png",
+    "/images/spoeni_ks_Page_1_77567135b1.png",
+    "/images/spoeni_ks_Page_2_973602c3c1.png",
+    "/images/spoeni_ks_Page_3_1b85493751.png",
+    "/images/spoeni_ks_Page_4_f1a71197ec.png",
+    "/images/PETTA_FASADA_37515e6855.jpg"
+  ],
+  "mk": {
+    "title": "Семејна куќа КС",
+    "location": "Штип",
+    "purpose": "Домување",
+    "concept": "Пространа семејна вила во предградието на град Штип."
+  },
+  "en": {
+    "title": "Family house KS",
+    "location": "Shtip",
+    "purpose": "Housing",
+    "concept": "A spacious family villa in the suburbs of Shtip."
+  }
+}

@@ -1,4 +1,5 @@
-import Repository from "@/repository/strapi_repo";
+import { LOCALES } from '@/i18n/locales'
+import Repository from "@/repository/content_repo";
 import Post from "@/model/Post"
 import { useRouter } from "next/router";
 import LightGallery from 'lightgallery/react';
@@ -18,7 +19,7 @@ import Head from "next/head";
 
 
 export async function getStaticPaths() {
-    const locales = ['mk', 'en']
+    const locales = [...LOCALES]
     const repository = new Repository()
     const paths: { params: { id: string, locale: string } }[] = []
     for (let locale of locales) {
@@ -30,7 +31,7 @@ export async function getStaticPaths() {
     return { paths, fallback: false }
 }
 
-export async function getStaticProps({ params }: { params: { id: number, locale: string } }) {
+export async function getStaticProps({ params }: { params: { id: string, locale: string } }) {
     const repository = new Repository();
     var post = await repository.getPostById(params.id, params.locale);
     if (!post) return { notFound: true };
@@ -51,7 +52,7 @@ export async function getStaticProps({ params }: { params: { id: number, locale:
 }
 
 
-export default function Project(props: { id: number, locale: string, post: any}) {
+export default function Project(props: { id: string, locale: string, post: any}) {
     const post = Post.fromJson(props.post);
 
     const translation = new Intl();

@@ -1,0 +1,21 @@
+{
+  "name": "Основен проект за рибник",
+  "type": "hydro",
+  "priority": 1,
+  "date": "2023-03-13",
+  "images": [
+    "/images/20230313_115246_02fff7d376.jpg"
+  ],
+  "mk": {
+    "title": "Основен проект за рибник",
+    "location": "река Белица, Македонски брод",
+    "purpose": "Хидротехника",
+    "concept": "Проектирање на систем за зафаќање на вода  и испуштање на вода  за потребите на рибник Белица."
+  },
+  "en": {
+    "title": "Main design project for fish farm",
+    "location": "Belica river, Makedonski Brod",
+    "purpose": "Hydrotechnics",
+    "concept": "Designing a system for water treatment for the needs of the Belica fish farm."
+  }
+}

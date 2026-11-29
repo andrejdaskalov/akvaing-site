@@ -1,0 +1,23 @@
+{
+  "name": "Концепт дизајн - трговски центар",
+  "type": "architecture",
+  "priority": 1,
+  "date": "2020-05-05",
+  "images": [
+    "/images/skratena_1_22f8cc7a1d.jpg",
+    "/images/skratena_2_ec89ecee24.jpg",
+    "/images/skratena_3_fe5eb2f438.jpg"
+  ],
+  "mk": {
+    "title": "Концепт дизајн - трговски центар",
+    "location": "Македонија",
+    "purpose": "Трговски единици",
+    "concept": "Предлог дизајн решение за отворен тип на трговски центар."
+  },
+  "en": {
+    "title": "Mall concept design",
+    "location": "Macedonia",
+    "purpose": "Commercial centre",
+    "concept": "Design proposal for open type mall."
+  }
+}

@@ -1,38 +1,50 @@
-This is a [Next.js](https://nextjs.org/) project bootstrapped with [`create-next-app`](https://github.com/vercel/next.js/tree/canary/packages/create-next-app).
+# akvaing.mk
 
-## Getting Started
+Static Next.js site (`output: 'export'`) with content managed in [TinaCMS](https://tina.io).
+Content is plain JSON files in this repo; there is no database or CMS server.
 
-First, run the development server:
-
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
+```
+editor clicks Save in /admin  ->  Tina Cloud commits to GitHub  ->  GitHub Actions builds
+-> FTPS upload to the cPanel host (SSH is disabled there)
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+- Editors: see [EDITING.md](EDITING.md).
+- Content: `content/projects/<id>.json` (shared fields + one text block per language, keyed by locale code: `mk: {...}`, `en: {...}`), `content/certificates.json`; images in `public/images/`.
+- Languages: `src/i18n/locales.ts` is the single list. To add one, add it there, add `src/i18n/translations.<code>.json` (and register it in `src/i18n/intl.js`), then fill in the new language group on projects in `/admin`. A project only appears in a language that has a title for it.
+- Content model / admin UI: `tina/config.ts`. Site reads the files directly at build time
+  (`src/repository/content_repo.ts`), so Tina Cloud is only needed for editing, never for building the pages.
+- Thumbnails (`small_<name>`) are generated at build time by `scripts/make-thumbs.mjs`.
+  Editors upload originals only.
+- Old Strapi export (kept for reference): `scripts/export-strapi.mjs`.
 
-You can start editing the page by modifying `pages/index.tsx`. The page auto-updates as you edit the file.
+## Develop
 
-[API routes](https://nextjs.org/docs/api-routes/introduction) can be accessed on [http://localhost:3000/api/hello](http://localhost:3000/api/hello). This endpoint can be edited in `pages/api/hello.ts`.
+```bash
+npm ci
+npm run dev          # Tina + Next, admin at http://localhost:3000/admin (local mode, no login)
+npm run build:local  # full static build into out/ without Tina Cloud
+```
 
-The `pages/api` directory is mapped to `/api/*`. Files in this directory are treated as [API routes](https://nextjs.org/docs/api-routes/introduction) instead of React pages.
+## Deploy (`.github/workflows/deploy.yml`)
 
-This project uses [`next/font`](https://nextjs.org/docs/basic-features/font-optimization) to automatically optimize and load Inter, a custom Google Font.
+Runs on every push to `master` and uploads `out/` over **explicit FTPS with certificate verification**.
+It only uploads changed files and never deletes files it did not upload (e.g. `.well-known` for SSL renewal).
 
-## Learn More
+Repository **secrets**:
 
-To learn more about Next.js, take a look at the following resources:
+| Secret | Value |
+|---|---|
+| `FTP_SERVER` | the hosting server's real hostname (`s2872.fra1.stableserver.net`), **not** `ftp.akvaing.mk` (its certificate does not match) |
+| `FTP_USERNAME` | FTP account (`deploy@akvaing.mk`) |
+| `FTP_PASSWORD` | its password |
+| `TINA_PUBLIC_CLIENT_ID` | Tina Cloud project client id |
+| `TINA_TOKEN` | Tina Cloud read-only token |
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+Repository **variable** `FTP_DIR`: target folder relative to the FTP account root. Unset = `test/`
+(safe default). Set it to `/` to publish to the live web root.
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js/) - your feedback and contributions are welcome!
+Without the two Tina secrets the workflow still builds and deploys, but `/admin` will not work.
 
-## Deploy on Vercel
+## Rollback
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/deployment) for more details.
+Re-run the workflow on an earlier commit (Actions -> Run workflow, or revert the content commit).

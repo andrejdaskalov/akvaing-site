@@ -1,0 +1,28 @@
+{
+  "name": "Детска градинка",
+  "type": "architecture",
+  "priority": 1,
+  "date": "2021-10-19",
+  "images": [
+    "/images/gradinka_lozovo_f2aface722.jpg",
+    "/images/1_e8511519bd.jpg",
+    "/images/spoeni_lozovo_Page_1_0e301dc45b.png",
+    "/images/spoeni_lozovo_Page_2_81e6e24e10.png",
+    "/images/spoeni_lozovo_Page_4_e8e19b13ae.png",
+    "/images/spoeni_lozovo_Page_6_695dbc20aa.png",
+    "/images/spoeni_lozovo_Page_5_12b7eeb7cb.png",
+    "/images/spoeni_lozovo_Page_3_f1ad7759fe.png"
+  ],
+  "mk": {
+    "title": "Детска градинка",
+    "location": "Општина Лозово",
+    "purpose": "Установа за предшколска возраст",
+    "concept": "Основен проект за изградба на детска градинка во с.Лозово."
+  },
+  "en": {
+    "title": "Kindergarden",
+    "location": "Lozovo",
+    "purpose": "Kindergarden",
+    "concept": "Main design project for a children's kindergarden in Lozovo."
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "name": "Урбанистички проект за фотоволтаици",
+  "type": "urban",
+  "priority": 1,
+  "date": "2023-05-10",
+  "images": [
+    "/images/foto_bc8a8fe29c.jpg"
+  ],
+  "mk": {
+    "title": "Урбанистички проект за фотоволтаици",
+    "location": "Штип",
+    "purpose": "Фотоволтаици",
+    "concept": "Урбанистички проект за фотоволтаични електрани."
+  },
+  "en": {
+    "title": "Urban plan for photovoltaic ",
+    "location": "Shtip",
+    "purpose": "Photovoltaic system",
+    "concept": "Urban planning for photovoltaic systems."
+  }
+}

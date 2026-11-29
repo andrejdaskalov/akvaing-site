@@ -1,0 +1,28 @@
+{
+  "name": "Семејна куќа ВС",
+  "type": "architecture",
+  "priority": 1,
+  "date": "2022-05-03",
+  "images": [
+    "/images/vesna_spoeno_Page_1_4c3116500a.png",
+    "/images/vesna_spoeno_Page_2_2622ce5fc3.png",
+    "/images/vesna_spoeno_Page_3_ad255cff11.png",
+    "/images/vesna_spoeno_Page_4_a2c3c6d800.png",
+    "/images/vesna_spoeno_Page_7_7e95187e45.png",
+    "/images/vesna_spoeno_Page_6_7a99f88f1c.png",
+    "/images/vesna_spoeno_Page_5_9f1e70c0c2.png",
+    "/images/vesna_spoeno_Page_8_26ce7f6a6d.png"
+  ],
+  "mk": {
+    "title": "Семејна куќа ВС",
+    "location": "Сопиште",
+    "purpose": "Домување",
+    "concept": "Семејна викенд куќа на падините на Водно.\nЛоцирана на терен во пад, со дворно место кое се развива на нивоа."
+  },
+  "en": {
+    "title": "Family House VS",
+    "location": "Sopishte",
+    "purpose": "Housing",
+    "concept": "A family's getaway house on the slopes of mount Vodno.\nLocated on a steep terrain, the backyard develops on different levels.\n"
+  }
+}

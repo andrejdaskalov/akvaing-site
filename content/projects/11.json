@@ -1,0 +1,21 @@
+{
+  "name": "Основен проект спомен обележје",
+  "type": "hydro",
+  "priority": 1,
+  "date": "2018-04-27",
+  "images": [
+    "/images/20180427_113943_34ecfa6a39.jpg"
+  ],
+  "mk": {
+    "title": "Основен проект спомен обележје",
+    "location": "Кочани",
+    "purpose": "Градежништво",
+    "concept": "Основен проект Парк за спомен обележје на Никола Карев с.Свиланово."
+  },
+  "en": {
+    "title": "Main design project for memorial park",
+    "location": "Kochani",
+    "purpose": "Landscaping",
+    "concept": "Main design project for Nikola Karev Memorial Park in Svilanovo Village."
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "name": "УП за ветеринарна станица",
+  "type": "urban",
+  "priority": 1,
+  "date": "2024-05-08",
+  "images": [
+    "/images/kuce_dc0b287492.jpg"
+  ],
+  "mk": {
+    "title": "УП за ветеринарна станица",
+    "location": "Штип",
+    "purpose": "Ветеринарни станици",
+    "concept": "Урбанистички проект вон опфат на урбанистички план за ветеринарна станица."
+  },
+  "en": {
+    "title": "UP for veterinary station",
+    "location": "Shtip",
+    "purpose": "Veterinary station",
+    "concept": "Urban planning for veterinary station."
+  }
+}

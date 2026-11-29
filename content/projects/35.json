@@ -1,0 +1,23 @@
+{
+  "name": "Станбен простор ЈЧ",
+  "type": "interior",
+  "priority": 1,
+  "date": "2022-05-03",
+  "images": [
+    "/images/trpezarija_mart_bf8ae96254.png",
+    "/images/kujna_2_94fc10009a.png",
+    "/images/dnevna_nov_f74dbed2a9.png"
+  ],
+  "mk": {
+    "title": "Станбен простор ЈЧ",
+    "location": "Карпош, Скопје",
+    "purpose": "Ентериерно уредување",
+    "concept": "Ентериерно уредување на станбена единица."
+  },
+  "en": {
+    "title": "Interior design JC",
+    "location": "Karposh, Skopje",
+    "purpose": "Interior Design",
+    "concept": "Housing unit interior design."
+  }
+}

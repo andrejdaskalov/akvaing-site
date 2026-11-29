@@ -34,5 +34,7 @@ yarn-error.log*
 *.tsbuildinfo
 next-env.d.ts
 
-/public/images/*
-/out/images/*
+# generated: thumbnails (scripts/make-thumbs.mjs) and the Tina admin / generated client
+/public/images/small_*
+/public/admin/
+/tina/__generated__/

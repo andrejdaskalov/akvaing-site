@@ -1,3 +1,4 @@
+import { LOCALES } from '@/i18n/locales'
 import React, { useState } from 'react';
 import Intl from '@/i18n/intl'
 import { ButtonGroup, ToggleButton } from 'react-bootstrap';
@@ -12,7 +13,7 @@ enum Location {
 }
 
 export async function getStaticPaths() {
-    const locales = ['mk', 'en']
+    const locales = [...LOCALES]
     const paths = locales.map((locale) => ({ params: { locale: locale } }))
     return { paths, fallback: false }
 }

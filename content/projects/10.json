@@ -1,0 +1,22 @@
+{
+  "name": "Реконструкција",
+  "type": "hydro",
+  "priority": 1,
+  "date": "2019-06-10",
+  "images": [
+    "/images/IMG_20190716_104816_fe433f3787.jpg",
+    "/images/IMG_20190716_104631_0147c9ff39.jpg"
+  ],
+  "mk": {
+    "title": "Реконструкција",
+    "location": "Велес",
+    "purpose": "Градежништво",
+    "concept": "Реконструкција на трибини, соблекувални и осветлување на фудбалски стадион Велес."
+  },
+  "en": {
+    "title": "Main design project for reconstruction",
+    "location": "Veles",
+    "purpose": "Reconstruction",
+    "concept": "Reconstruction of seating area, dressing rooms and lighting at Veles football stadium."
+  }
+}

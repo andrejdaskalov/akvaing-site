@@ -1,0 +1,23 @@
+{
+  "name": "Станбена единица СМ",
+  "type": "interior",
+  "priority": 1,
+  "date": "2021-05-04",
+  "images": [
+    "/images/03p_8d55c379f1.jpg",
+    "/images/01_94823f478a.png",
+    "/images/DETSKA_1_bce63aabfd.jpg"
+  ],
+  "mk": {
+    "title": "Станбена единица СМ",
+    "location": "Аеродром, Скопје",
+    "purpose": "Ентериерно уредување",
+    "concept": "Ентериерно уредување на стан во Аеродром."
+  },
+  "en": {
+    "title": "Housing unit SM",
+    "location": "Аеродром, Скопје",
+    "purpose": "Interior Design",
+    "concept": "Interior design of housing unit in Aerodrom, Skopje."
+  }
+}

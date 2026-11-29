@@ -1,0 +1,32 @@
+{
+  "name": "Семејна куќа АР",
+  "type": "architecture",
+  "priority": 10,
+  "date": "2023-05-09",
+  "images": [
+    "/images/04a_2c9d6f719d.jpg",
+    "/images/pozadi_siva_nebo_90f190cc8f.jpg",
+    "/images/spoeni_rizovi_Page_01_a0429fc12a.png",
+    "/images/spoeni_rizovi_Page_02_5c14d6ecf8.png",
+    "/images/spoeni_rizovi_Page_03_ab08d9ae34.png",
+    "/images/spoeni_rizovi_Page_04_0e3ff3bbec.png",
+    "/images/spoeni_rizovi_Page_05_51d3f22dab.png",
+    "/images/spoeni_rizovi_Page_06_4ce9460d69.png",
+    "/images/spoeni_rizovi_Page_07_345298c049.png",
+    "/images/spoeni_rizovi_Page_08_b0f324daa1.png",
+    "/images/spoeni_rizovi_Page_09_c3229d6e11.png",
+    "/images/spoeni_rizovi_Page_10_f1de27cd76.png"
+  ],
+  "mk": {
+    "title": "Семејна куќа АР",
+    "location": "Сопиште",
+    "purpose": "Домување",
+    "concept": "Модерна минималистичка семејна вила.\nПриземниот простор е флуиден, кој е отворен кон надворешноста, додека нивото е приватен простор за млада фамилија."
+  },
+  "en": {
+    "title": "Family House AR",
+    "location": "Sopishte",
+    "purpose": "Домување",
+    "concept": "Modern minimalistic family villa.\nThe ground floor is fluid, and open to the outdoor space, while the upper floor is the private part for a young family.\n"
+  }
+}
